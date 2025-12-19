@@ -1,0 +1,104 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34 !important;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white !important;
+}
+
+.App-link {
+  color: #61dafb !important;
+}
+
+/* === Force normal light mode === */
+body {
+  background-color: white !important;
+  color: black !important;
+}
+
+/* === Dark mode === */
+body.dark-mode {
+  background-color: #121212 !important;
+  color: #e0e0e0 !important;
+}
+
+/* Ensure everything under body takes these colors */
+body.dark-mode * {
+  background-color: inherit !important;
+  color: inherit !important;
+}
+
+/* Specific tweaks for nested elements */
+body.dark-mode .App-header {
+  background-color: #1e1e1e !important;
+  color: #e0e0e0 !important;
+}
+
+body.dark-mode a,
+body.dark-mode .App-link {
+  color: #90caf9 !important;
+}
+
+body.dark-mode table {
+  background-color: #1e1e1e !important;
+  color: #ddd !important;
+  border-color: #444 !important;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+  border-color: #555 !important;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #222 !important;
+  color: #eee !important;
+  border: 1px solid #555 !important;
+}
+
+body.dark-mode button,
+body.dark-mode .button-link {
+  background-color: #333 !important;
+  color: #eee !important;
+  border: 1px solid #666 !important;
+}
+
+body.dark-mode nav {
+  background-color: #1a1a1a !important;
+}
+
+/* Root should inherit and fill */
+#root {
+  min-height: 100vh;
+  background-color: inherit !important;
+  color: inherit !important;
+}
+
+/* For consistency in light mode */
+a {
+  color: #007bff !important;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline !important;
+}
